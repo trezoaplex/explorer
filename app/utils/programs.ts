@@ -30,7 +30,7 @@ export enum PROGRAM_NAMES {
 
     // other
     ACUMEN = 'Acumen Program',
-    BREAK_SOLANA = 'Break Solana Program',
+    BREAK_SOLANA = 'Break Trezoa Program',
     CHAINLINK_ORACLE = 'Chainlink OCR2 Oracle Program',
     CHAINLINK_STORE = 'Chainlink Store Program',
     CLOCKWORK_1 = 'Clockwork Thread Program v1',
@@ -42,7 +42,7 @@ export enum PROGRAM_NAMES {
     MANGO_3 = 'Mango Program v3',
     MARINADE = 'Marinade Staking Program',
     MERCURIAL = 'Mercurial Stable Swap Program',
-    METAPLEX = 'Metaplex Program',
+    METAPLEX = 'Trezoaplex Program',
     NFT_AUCTION = 'NFT Auction Program',
     NFT_CANDY_MACHINE = 'NFT Candy Machine Program',
     NFT_CANDY_MACHINE_V2 = 'NFT Candy Machine Program V2',
@@ -71,7 +71,7 @@ export enum PROGRAM_NAMES {
     SERUM_SWAP = 'Serum Swap Program',
     SERUM_POOL = 'Serum Pool',
     SOLEND = 'Solend Program',
-    SOLIDO = 'Lido for Solana Program',
+    SOLIDO = 'Lido for Trezoa Program',
     STEP_SWAP = 'Step Finance Swap Program',
     SWIM_SWAP = 'Swim Swap Program',
     SWITCHBOARD = 'Switchboard Oracle Program',
@@ -79,8 +79,8 @@ export enum PROGRAM_NAMES {
     WORMHOLE_CORE = 'Wormhole Core Bridge',
     WORMHOLE_TOKEN = 'Wormhole Token Bridge',
     WORMHOLE_NFT = 'Wormhole NFT Bridge',
-    SOLANART = 'Solanart',
-    SOLANART_GO = 'Solanart - Global offers',
+    SOLANART = 'Trezoart',
+    SOLANART_GO = 'Trezoart - Global offers',
     STEPN_DEX = 'STEPN Dex',
     OPENBOOK_DEX = 'OpenBook Dex',
 }
@@ -445,9 +445,9 @@ export const TOKEN_IDS: { [key: string]: string } = {
   TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb: 'Token-2022 Program',
 } as const;
 
-export type TokenProgram = 'spl-token' | 'spl-token-2022';
+export type TokenProgram = 'tpl-token' | 'tpl-token-2022';
 export function assertIsTokenProgram(program: string): asserts program is TokenProgram {
-    if (program !== 'spl-token' && program !== 'spl-token-2022') throw new Error("Expected token program name of `spl-token` or `spl-token-2022`");
+    if (program !== 'tpl-token' && program !== 'tpl-token-2022') throw new Error("Expected token program name of `tpl-token` or `tpl-token-2022`");
 }
 export function isTokenProgram(program: string): program is TokenProgram {
     try {

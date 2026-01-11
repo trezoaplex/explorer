@@ -1,6 +1,6 @@
 'use client';
 
-import { useAnchorProgram } from '@providers/anchor';
+import { useAnchorProgram } from '@providers/trezoa';
 import { useCluster } from '@providers/cluster';
 import ReactJson from 'react-json-view';
 
@@ -18,7 +18,7 @@ export function AnchorProgramCard({ programId }: { programId: string }) {
                 <div className="card-header">
                     <div className="row align-items-center">
                         <div className="col">
-                            <h3 className="card-header-title">Anchor IDL</h3>
+                            <h3 className="card-header-title">Trezoa IDL</h3>
                         </div>
                     </div>
                 </div>

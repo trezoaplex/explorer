@@ -13,7 +13,7 @@ import {
     PublicKey,
     StakeActivationData,
     SystemProgram,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import { Cluster } from '@utils/cluster';
 import { pubkeyToString } from '@utils/index';
 import { assertIsTokenProgram, TokenProgram } from '@utils/programs';
@@ -383,8 +383,8 @@ async function handleParsedAccountData(
             };
         }
 
-        case 'spl-token':
-        case 'spl-token-2022': {
+        case 'tpl-token':
+        case 'tpl-token-2022': {
             const parsed = create(info, TokenAccount);
             let nftData;
 

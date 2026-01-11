@@ -1,10 +1,10 @@
 import { ErrorCard } from '@components/common/ErrorCard';
-import { BorshAccountsCoder } from '@project-serum/anchor';
-import { IdlTypeDef } from '@project-serum/anchor/dist/cjs/idl';
+import { BorshAccountsCoder } from '@trezoa-serum/trezoa';
+import { IdlTypeDef } from '@trezoa-serum/trezoa/dist/cjs/idl';
 import { Account } from '@providers/accounts';
-import { useAnchorProgram } from '@providers/anchor';
+import { useAnchorProgram } from '@providers/trezoa';
 import { useCluster } from '@providers/cluster';
-import { getAnchorProgramName, mapAccountToRows } from '@utils/anchor';
+import { getAnchorProgramName, mapAccountToRows } from '@utils/trezoa';
 import React, { useMemo } from 'react';
 
 export function AnchorAccountCard({ account }: { account: Account }) {
@@ -39,9 +39,9 @@ export function AnchorAccountCard({ account }: { account: Account }) {
     }, [anchorProgram, rawData]);
 
     if (lamports === undefined) return null;
-    if (!anchorProgram) return <ErrorCard text="No Anchor IDL found" />;
+    if (!anchorProgram) return <ErrorCard text="No Trezoa IDL found" />;
     if (!decodedAccountData || !accountDef) {
-        return <ErrorCard text="Failed to decode account data according to the public Anchor interface" />;
+        return <ErrorCard text="Failed to decode account data according to the public Trezoa interface" />;
     }
 
     return (

@@ -12,14 +12,14 @@ type Props = Readonly<{
 
 export async function generateMetadata(props: AddressPageMetadataProps): Promise<Metadata> {
     return {
-        description: `The Interface Definition Language (IDL) file for the Anchor program at address ${props.params.address} on Solana`,
-        title: `Anchor Program IDL | ${await getReadableTitleFromAddress(props)} | Solana`,
+        description: `The Interface Definition Language (IDL) file for the Trezoa program at address ${props.params.address} on Trezoa`,
+        title: `Trezoa Program IDL | ${await getReadableTitleFromAddress(props)} | Trezoa`,
     };
 }
 
 export default function AnchorProgramIDLPage({ params: { address } }: Props) {
     return (
-        <Suspense fallback={<LoadingCard message="Loading anchor program IDL" />}>
+        <Suspense fallback={<LoadingCard message="Loading trezoa program IDL" />}>
             <AnchorProgramCard programId={address} />
         </Suspense>
     );

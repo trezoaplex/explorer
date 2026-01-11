@@ -1,4 +1,4 @@
-import { TransactionError } from '@solana/web3.js';
+import { TransactionError } from '@trezoa/web3.js';
 
 const instructionErrorMessage: Map<string, string> = new Map([
     ['GenericError', 'generic instruction error'],
@@ -41,7 +41,7 @@ const instructionErrorMessage: Map<string, string> = new Map([
     ['ComputationalBudgetExceeded', 'Computational budget exceeded'],
     ['PrivilegeEscalation', 'Cross-program invocation with unauthorized signer or writable account'],
     ['ProgramEnvironmentSetupFailure', 'Failed to create program execution environment'],
-    ['ProgramFailedToComplete', 'Program failed to complete'],
+    ['ProgramFailedToCotplete', 'Program failed to cotplete'],
     ['ProgramFailedToCompile', 'Program failed to compile'],
     ['Immutable', 'Account is immutable'],
     ['IncorrectAuthority', 'Incorrect authority provided'],

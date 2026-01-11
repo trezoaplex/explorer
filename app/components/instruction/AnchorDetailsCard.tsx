@@ -1,13 +1,13 @@
 import { Address } from '@components/common/Address';
-import { BorshInstructionCoder, Idl, Instruction, Program } from '@project-serum/anchor';
-import { IdlInstruction } from '@project-serum/anchor/dist/cjs/idl';
-import { SignatureResult, TransactionInstruction } from '@solana/web3.js';
+import { BorshInstructionCoder, Idl, Instruction, Program } from '@trezoa-serum/trezoa';
+import { IdlInstruction } from '@trezoa-serum/trezoa/dist/cjs/idl';
+import { SignatureResult, TransactionInstruction } from '@trezoa/web3.js';
 import {
     getAnchorAccountsFromInstruction,
     getAnchorNameForInstruction,
     getAnchorProgramName,
     mapIxArgsToRows,
-} from '@utils/anchor';
+} from '@utils/trezoa';
 import { camelToTitleCase } from '@utils/index';
 import { useMemo } from 'react';
 
@@ -69,7 +69,7 @@ function AnchorDetails({ ix, anchorProgram }: { ix: TransactionInstruction; anch
         return (
             <tr>
                 <td colSpan={3} className="text-lg-center">
-                    Failed to decode account data according to the public Anchor interface
+                    Failed to decode account data according to the public Trezoa interface
                 </td>
             </tr>
         );

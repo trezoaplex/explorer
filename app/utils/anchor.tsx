@@ -1,8 +1,8 @@
 import { Address } from '@components/common/Address';
-import { BorshInstructionCoder, Idl, Program } from '@project-serum/anchor';
-import { IdlField, IdlInstruction, IdlType, IdlTypeDef } from '@project-serum/anchor/dist/cjs/idl';
-import { useAnchorProgram } from '@providers/anchor';
-import { PublicKey, TransactionInstruction } from '@solana/web3.js';
+import { BorshInstructionCoder, Idl, Program } from '@trezoa-serum/trezoa';
+import { IdlField, IdlInstruction, IdlType, IdlTypeDef } from '@trezoa-serum/trezoa/dist/cjs/idl';
+import { useAnchorProgram } from '@providers/trezoa';
+import { PublicKey, TransactionInstruction } from '@trezoa/web3.js';
 import { Cluster } from '@utils/cluster';
 import { camelToTitleCase, numberWithSeparator, snakeToTitleCase } from '@utils/index';
 import { getProgramName } from '@utils/tx';
@@ -67,7 +67,7 @@ export function getAnchorAccountsFromInstruction(
             return null;
         }
         return idlInstructions[0].accounts as {
-            // type coercing since anchor doesn't export the underlying type
+            // type coercing since trezoa doesn't export the underlying type
             name: string;
             isMut: boolean;
             isSigner: boolean;

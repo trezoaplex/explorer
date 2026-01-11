@@ -6,14 +6,14 @@ import { MessageBanner } from '@components/MessageBanner';
 import { Navbar } from '@components/Navbar';
 import { SearchBar } from '@components/SearchBar';
 import { ClusterProvider } from '@providers/cluster';
-import { ScrollAnchorProvider } from '@providers/scroll-anchor';
+import { ScrollAnchorProvider } from '@providers/scroll-trezoa';
 import { Rubik } from 'next/font/google';
 import { Metadata } from 'next/types';
 
 export const metadata: Metadata = {
-    description: 'Inspect transactions, accounts, blocks, and more on the Solana blockchain',
+    description: 'Inspect transactions, accounts, blocks, and more on the Trezoa blockchain',
     manifest: '/manifest.json',
-    title: 'Explorer | Solana',
+    title: 'Explorer | Trezoa',
     viewport: {
         initialScale: 1,
         maximumScale: 1,

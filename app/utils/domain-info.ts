@@ -1,7 +1,7 @@
-import { getHashedName, getNameAccountKey, getNameOwner } from '@bonfida/spl-name-service';
-import { Connection, PublicKey } from '@solana/web3.js';
+import { getHashedName, getNameAccountKey, getNameOwner } from '@bonfida/tpl-name-service';
+import { Connection, PublicKey } from '@trezoa/web3.js';
 
-// Address of the SOL TLD
+// Address of the TRZ TLD
 export const SOL_TLD_AUTHORITY = new PublicKey('58PwtjSDuFHuUkYjH9BYnnQKHfwo9reZhC2zMJv9JPkx');
 
 async function getDomainKey(name: string, nameClass?: PublicKey, nameParent?: PublicKey) {
@@ -16,13 +16,13 @@ export interface DomainInfo {
 }
 
 export const hasDomainSyntax = (value: string) => {
-    return value.length > 4 && value.substring(value.length - 4) === '.sol';
+    return value.length > 4 && value.substring(value.length - 4) === '.trz';
 };
 
-// returns non empty wallet string if a given .sol domain is owned by a wallet
+// returns non empty wallet string if a given .trz domain is owned by a wallet
 export async function getDomainInfo(domain: string, connection: Connection) {
     const domainKey = await getDomainKey(
-        domain.slice(0, -4), // remove .sol
+        domain.slice(0, -4), // remove .trz
         undefined,
         SOL_TLD_AUTHORITY
     );
