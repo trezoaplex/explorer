@@ -30,7 +30,7 @@ export enum PROGRAM_NAMES {
 
     // other
     ACUMEN = 'Acumen Program',
-    BREAK_SOLANA = 'Break Trezoa Program',
+    BREAK_TREZOA = 'Break Trezoa Program',
     CHAINLINK_ORACLE = 'Chainlink OCR2 Oracle Program',
     CHAINLINK_STORE = 'Chainlink Store Program',
     CLOCKWORK_1 = 'Clockwork Thread Program v1',
@@ -79,8 +79,8 @@ export enum PROGRAM_NAMES {
     WORMHOLE_CORE = 'Wormhole Core Bridge',
     WORMHOLE_TOKEN = 'Wormhole Token Bridge',
     WORMHOLE_NFT = 'Wormhole NFT Bridge',
-    SOLANART = 'Trezoart',
-    SOLANART_GO = 'Trezoart - Global offers',
+    SOLANART = 'Solanart',
+    SOLANART_GO = 'Solanart - Global offers',
     STEPN_DEX = 'STEPN Dex',
     OPENBOOK_DEX = 'OpenBook Dex',
 }
@@ -181,7 +181,7 @@ export const PROGRAM_INFO_BY_ID: { [address: string]: ProgramInfo } = {
     },
     BrEAK7zGZ6dM71zUDACDqJnekihmwF15noTddWTsknjC: {
         deployments: LIVE_CLUSTERS,
-        name: PROGRAM_NAMES.BREAK_SOLANA,
+        name: PROGRAM_NAMES.BREAK_TREZOA,
     },
     // other
     C64kTdg1Hzv5KoQmZrQRcm2Qz7PkxtFBgw7EpFhvYn8W: {

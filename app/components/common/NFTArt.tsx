@@ -1,7 +1,7 @@
 import { Stream } from '@cloudflare/stream-react';
 import { LoadingArtPlaceholder } from '@components/common/LoadingArtPlaceholder';
 import ErrorLogo from '@img/logos-trezoa/dark-trezoa-logo.svg';
-import { MetadataJson, MetaDataJsonCategory, MetadataJsonFile } from '@metaplex/js';
+import { MetadataJson, MetaDataJsonCategory, MetadataJsonFile } from '@trezoaplex/js';
 import { PublicKey } from '@trezoa/web3.js';
 import { getLast } from '@utils/index';
 import Image from 'next/image';

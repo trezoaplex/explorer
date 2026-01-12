@@ -39,7 +39,7 @@ export function microLamportsToLamportsString(microLamports: number | bigint, ma
     return new Intl.NumberFormat('en-US', { maximumFractionDigits }).format(lamports);
 }
 
-export function lamportsToSol(lamports: number | bigint): number {
+export function lamportsToTrz(lamports: number | bigint): number {
     if (typeof lamports === 'number') {
         return lamports / LAMPORTS_PER_TRZ;
     }
@@ -52,12 +52,12 @@ export function lamportsToSol(lamports: number | bigint): number {
     const absLamports = lamports < 0 ? -lamports : lamports;
     const lamportsString = absLamports.toString(10).padStart(10, '0');
     const splitIndex = lamportsString.length - 9;
-    const solString = lamportsString.slice(0, splitIndex) + '.' + lamportsString.slice(splitIndex);
-    return signMultiplier * parseFloat(solString);
+    const trzString = lamportsString.slice(0, splitIndex) + '.' + lamportsString.slice(splitIndex);
+    return signMultiplier * parseFloat(trzString);
 }
 
-export function lamportsToSolString(lamports: number | bigint, maximumFractionDigits = 9): string {
-    const trz = lamportsToSol(lamports);
+export function lamportsToTrzString(lamports: number | bigint, maximumFractionDigits = 9): string {
+    const trz = lamportsToTrz(lamports);
     return new Intl.NumberFormat('en-US', { maximumFractionDigits }).format(trz);
 }
 

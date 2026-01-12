@@ -1,6 +1,6 @@
 'use client';
 
-import { Connection, programs } from '@metaplex/js';
+import { Connection, programs } from '@trezoaplex/js';
 import { useCluster } from '@providers/cluster';
 import { PublicKey } from '@trezoa/web3.js';
 import { displayAddress, TokenLabelInfo } from '@utils/tx';
@@ -52,9 +52,9 @@ export function Address({
 
     let addressLabel = raw ? address : display;
 
-    const metaplexData = useTokenMetadata(useMetadata, address);
-    if (metaplexData && metaplexData.data) {
-        addressLabel = metaplexData.data.data.name;
+    const trezoaplexData = useTokenMetadata(useMetadata, address);
+    if (trezoaplexData && trezoaplexData.data) {
+        addressLabel = trezoaplexData.data.data.name;
     }
 
     const tokenInfo = useTokenInfo(fetchTokenLabelInfo, address);

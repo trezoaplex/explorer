@@ -1,6 +1,6 @@
 'use client';
 
-import { MetadataJson, programs } from '@metaplex/js';
+import { MetadataJson, programs } from '@trezoaplex/js';
 import getEditionInfo, { EditionInfo } from '@providers/accounts/utils/getEditionInfo';
 import * as Cache from '@providers/cache';
 import { ActionType, FetchStatus } from '@providers/cache';

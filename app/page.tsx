@@ -19,7 +19,7 @@ import {
 } from '@providers/stats/trezoaClusterStats';
 import { Status, SupplyProvider, useFetchSupply, useSupply } from '@providers/supply';
 import { ClusterStatus } from '@utils/cluster';
-import { abbreviatedNumber, lamportsToSol, slotsToHumanString } from '@utils/index';
+import { abbreviatedNumber, lamportsToTrz, slotsToHumanString } from '@utils/index';
 import { percentage } from '@utils/math';
 import React from 'react';
 
@@ -132,7 +132,7 @@ function StakingComponent() {
 }
 
 function displayLamports(value: number | bigint) {
-    return abbreviatedNumber(lamportsToSol(value));
+    return abbreviatedNumber(lamportsToTrz(value));
 }
 
 function StatsCardBody() {

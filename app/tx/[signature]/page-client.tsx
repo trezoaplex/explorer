@@ -411,7 +411,7 @@ function AccountsCard({ signature }: SignatureProps) {
                     <Address pubkey={pubkey} link fetchTokenLabelInfo />
                 </td>
                 <td>
-                    <BalanceDelta delta={delta} isSol />
+                    <BalanceDelta delta={delta} isTrz />
                 </td>
                 <td>
                     <SolBalance lamports={post} />

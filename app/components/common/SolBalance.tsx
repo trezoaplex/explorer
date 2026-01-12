@@ -1,4 +1,4 @@
-import { lamportsToSolString } from '@utils/index';
+import { lamportsToTrzString } from '@utils/index';
 import React from 'react';
 
 export function SolBalance({
@@ -10,7 +10,7 @@ export function SolBalance({
 }) {
     return (
         <span>
-            ◎<span className="font-monospace">{lamportsToSolString(lamports, maximumFractionDigits)}</span>
+            ◎<span className="font-monospace">{lamportsToTrzString(lamports, maximumFractionDigits)}</span>
         </span>
     );
 }

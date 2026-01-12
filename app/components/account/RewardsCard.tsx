@@ -8,7 +8,7 @@ import { useAccountInfo } from '@providers/accounts';
 import { useFetchRewards, useRewards } from '@providers/accounts/rewards';
 import { FetchStatus } from '@providers/cache';
 import { PublicKey } from '@trezoa/web3.js';
-import { lamportsToSolString } from '@utils/index';
+import { lamportsToTrzString } from '@utils/index';
 import React from 'react';
 
 const U64_MAX = BigInt('0xffffffffffffffff');
@@ -63,8 +63,8 @@ export function RewardsCard({ address }: { address: string }) {
                 <td>
                     <Slot slot={reward.effectiveSlot} link />
                 </td>
-                <td>{lamportsToSolString(reward.amount)}</td>
-                <td>{lamportsToSolString(reward.postBalance)}</td>
+                <td>{lamportsToTrzString(reward.amount)}</td>
+                <td>{lamportsToTrzString(reward.postBalance)}</td>
             </tr>
         );
     });
