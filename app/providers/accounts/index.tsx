@@ -262,7 +262,7 @@ async function fetchMultipleAccounts({
                         }
                     }
 
-                    // If we cannot parse account layout as native spl account
+                    // If we cannot parse account layout as native tpl account
                     // then keep raw data for other components to decode
                     let rawData: Buffer | undefined;
                     if (!parsedData && !('parsed' in result.data) && dataMode !== 'skip') {

@@ -2,7 +2,7 @@
 
 import { ConcurrentMerkleTreeCard } from '@components/account/ConcurrentMerkleTreeCard';
 import { ParsedAccountRenderer } from '@components/account/ParsedAccountRenderer';
-import { PROGRAM_ID } from '@trezoa/spl-account-compression';
+import { PROGRAM_ID } from '@trezoa/tpl-account-compression';
 import React from 'react';
 
 type Props = Readonly<{

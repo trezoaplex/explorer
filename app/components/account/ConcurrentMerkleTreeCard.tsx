@@ -1,4 +1,4 @@
-import { ConcurrentMerkleTreeAccount } from '@trezoa/spl-account-compression';
+import { ConcurrentMerkleTreeAccount } from '@trezoa/tpl-account-compression';
 import { PublicKey } from '@trezoa/web3.js';
 
 import { Address } from '../common/Address';
