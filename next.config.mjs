@@ -11,7 +11,7 @@ const nextConfig = {
     remotePatterns: [
       {
         hostname: 'raw.githubusercontent.com',
-        pathname: '/trezoa-labs/token-list/main/assets/**',
+        pathname: '/trezoa-team/token-list/main/assets/**',
         port: '',
         protocol: 'https',
       },
